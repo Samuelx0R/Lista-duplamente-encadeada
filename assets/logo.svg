@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-labelledby="t d">
+  <title id="t">Lista Duplamente Encadeada</title>
+  <desc id="d">Três nós ligados nos dois sentidos: cada nó aponta para o anterior e para o próximo; head marca o primeiro e tail o último.</desc>
+  <defs>
+    <linearGradient id="node" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2ec4b6"/>
+      <stop offset="1" stop-color="#3a86ff"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e0e6ed"/>
+    </marker>
+  </defs>
+  <rect width="760" height="300" rx="22" fill="#0d1b2a"/>
+  <g font-family="'Fira Code','Consolas','Menlo',monospace" text-anchor="middle">
+    <text x="380" y="52" font-size="22" fill="#e0e6ed" font-weight="bold">Lista Duplamente Encadeada</text>
+
+    <text x="30" y="157" font-size="12" fill="#8da2b8">NULL</text>
+    <g fill="url(#node)">
+      <rect x="95" y="120" width="130" height="64" rx="10"/>
+      <rect x="315" y="120" width="130" height="64" rx="10"/>
+      <rect x="535" y="120" width="130" height="64" rx="10"/>
+    </g>
+    <g font-size="16" fill="#0d1b2a" font-weight="bold">
+      <text x="160" y="158">Ayssa</text>
+      <text x="380" y="158">Samuel</text>
+      <text x="600" y="158">Sara</text>
+    </g>
+    <text x="730" y="157" font-size="12" fill="#8da2b8">NULL</text>
+
+    <g stroke="#e0e6ed" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+      <path d="M225,140 L312,140"/>
+      <path d="M315,166 L228,166"/>
+      <path d="M445,140 L532,140"/>
+      <path d="M535,166 L448,166"/>
+      <path d="M95,152 L55,152"/>
+      <path d="M665,152 L705,152"/>
+      <path d="M160,92 L160,117"/>
+      <path d="M600,92 L600,117"/>
+    </g>
+    <g font-size="15" fill="#8da2b8">
+      <text x="160" y="84">head</text>
+      <text x="600" y="84">tail</text>
+    </g>
+
+    <text x="380" y="250" font-size="14" fill="#8da2b8">cada nó = anterior + dado + próximo</text>
+  </g>
+</svg>
